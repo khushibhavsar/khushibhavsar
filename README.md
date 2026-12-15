@@ -4,7 +4,7 @@
 
 I'm passionate about **building accessible and user-friendly web experiences** using **HTML, CSS, and JavaScript**. Currently, I'm honing my skills in web development and contributing to meaningful projects.  
      
- **Languages**: HTML, CSS, JavaScript, Python
+ **Languages**: HTML, CSS, JavaScript, Python, C, C++
  **Tools & Frameworks**: Git, GitHub, VS Code, React  
  **Other**: UI/UX Design Principles, Accessibility  
 
